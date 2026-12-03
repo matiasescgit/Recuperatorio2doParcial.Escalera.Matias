@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="446.0" prefWidth="668.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controladores.VistaFormularioController">
+   <children>
+      <Button fx:id="btnAceptar" layoutX="148.0" layoutY="381.0" mnemonicParsing="false" onAction="#aceptar" prefHeight="25.0" prefWidth="76.0" text="Aceptar" />
+      <Button fx:id="btnCancelar" layoutX="423.0" layoutY="381.0" mnemonicParsing="false" onAction="#cancelar" prefHeight="25.0" prefWidth="76.0" text="Cancelar" />
+      <RadioButton fx:id="rbMecanica" layoutX="232.0" layoutY="254.0" mnemonicParsing="false" onAction="#actualizarCamposPorTipo" text="Mecanica">
+         <toggleGroup>
+            <ToggleGroup fx:id="tglTipo" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="rbAcuatica" layoutX="428.0" layoutY="254.0" mnemonicParsing="false" onAction="#actualizarCamposPorTipo" text="Acuatica" toggleGroup="$tglTipo" />
+      <ComboBox fx:id="cmbFabricantes" layoutX="391.0" layoutY="186.0" prefHeight="25.0" prefWidth="173.0" promptText="Seleccione un fabricante" />
+      <Label layoutX="40.0" layoutY="33.0" text="ID de atraccion:">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="41.0" layoutY="62.0" text="Nombre:">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="41.0" layoutY="91.0" text="Capacidad maxima de personas:">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="41.0" layoutY="120.0" text="Costo de mantenimiento mensual:">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="40.0" layoutY="149.0" text="Año de instalacion:">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="41.0" layoutY="185.0" text="Fabricante asociado:">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="41.0" layoutY="249.0" text="Seleccione un tipo:">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtId" layoutX="391.0" layoutY="34.0" prefHeight="25.0" prefWidth="165.0" />
+      <TextField fx:id="txtNombre" layoutX="391.0" layoutY="63.0" prefHeight="25.0" prefWidth="165.0" />
+      <TextField fx:id="txtCapacidadMaxima" layoutX="391.0" layoutY="92.0" prefHeight="25.0" prefWidth="165.0" />
+      <TextField fx:id="txtCostoMensual" layoutX="391.0" layoutY="121.0" prefHeight="25.0" prefWidth="165.0" />
+      <TextField fx:id="txtAnioInstalacion" layoutX="391.0" layoutY="150.0" prefHeight="25.0" prefWidth="165.0" />
+      <Label layoutX="235.0" layoutY="288.0" text="Velocidad maxima (km/h):" />
+      <TextField fx:id="txtVelocidadMaxima" layoutX="230.0" layoutY="306.0" />
+      <Label layoutX="431.0" layoutY="288.0" text="Profundidad maxima (mts):" />
+      <TextField fx:id="txtProfundidadMaxima" layoutX="428.0" layoutY="306.0" />
+   </children>
+</AnchorPane>

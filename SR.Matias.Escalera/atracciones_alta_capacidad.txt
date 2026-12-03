@@ -1,0 +1,2 @@
+Tipo: Atraccion Acuatica - ID: 2 - Nombre: Generico 2 - Capacidad maxima: 50 personas - Costo de mantenimiento mensual: $50000.0 - Anio de instalacion: 2026 - Fabricante: [ProSlide - Pais: Canada] - Profundidad maxima: 150.0 metros
+Tipo: Atraccion Mecanica - ID: 3 - Nombre: Generico 3 - Capacidad maxima: 150 personas - Costo de mantenimiento mensual: $2.5 - Anio de instalacion: 1800 - Fabricante: [Intamin - Pais: Liechtenstein] - Velocidad maxima: 150.0 km/h
